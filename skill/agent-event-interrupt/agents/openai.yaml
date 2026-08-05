@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agent 事件中断"
+  short_description: "绑定当前任务，由外部事件原地唤醒 Agent"
+  default_prompt: "Use $agent-event-interrupt to attach this Codex task and resume it from an external event without polling."
+
+policy:
+  allow_implicit_invocation: true
